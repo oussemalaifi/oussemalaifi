@@ -54,6 +54,15 @@ I co-founded EduBridge to help Tunisian students get into data and AI degrees in
 </tr>
 </table>
 
+## 2026, stop by stop
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/year-mobile.svg">
+  <img src="assets/year.svg" alt="My 2026 on GitHub as a bus line, one dot per active day. March: French monarchies, then a first mobility score. April: GeoPoliScope. April to June: rural mobility index with EPFL researchers. September: apprenticeship starts. December: data warehouse and growth study, then this profile." width="100%">
+</picture>
+
+Each dot is a day on GitHub, and bigger dots mean more contributions.
+
 ## What I work with
 
 Python, FastAPI, SQL, PostgreSQL, JavaScript, Power BI, SAP BusinessObjects and R. Currently learning Docker, Airflow and dbt.
