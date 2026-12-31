@@ -38,6 +38,15 @@ I'm an apprentice in data and BI who builds small tools for people with real pro
 
 </details>
 
+<a href="https://github.com/oussemalaifi/oussemalaifi/issues/new?template=messy-problem.yml">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/messy-problem-mobile.svg">
+  <img src="assets/messy-problem.svg" alt="Got a messy problem? Give it to me. You describe it, I ask questions within 48 hours, I build version one, you try it." width="100%">
+</picture>
+</a>
+
+[Tell me about your problem](https://github.com/oussemalaifi/oussemalaifi/issues/new?template=messy-problem.yml), or [see the ones already on the desk](https://github.com/oussemalaifi/oussemalaifi/issues?q=label%3Amessy-problem).
+
 ## In the field
 
 ### Rural mobility, with EPFL researchers

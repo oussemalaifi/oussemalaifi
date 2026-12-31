@@ -1,0 +1,40 @@
+name: Give me a messy problem
+description: Describe something that wastes your time. Three lines are enough.
+title: "Messy problem: "
+labels: ["messy-problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for bringing a real problem. I reply with questions within 48 hours. If it fits, I build a small first version and you try it.
+
+        **This page is public.** Please leave out names, client data, passwords and anything confidential.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What wastes your time?
+      description: Tell it the way you would tell a colleague.
+      placeholder: Every Monday I copy orders from three emails into one spreadsheet, and I always miss one.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you deal with it today?
+      placeholder: By hand, about an hour a week.
+    validations:
+      required: true
+  - type: input
+    id: success
+    attributes:
+      label: How would you know it is solved?
+      placeholder: I stop missing orders.
+    validations:
+      required: false
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before you send
+      options:
+        - label: There is no personal or confidential data in what I wrote.
+          required: true
