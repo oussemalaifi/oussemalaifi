@@ -7,6 +7,37 @@ I'm a data and software engineer in training, based in Aurillac, France, and wor
 
 [Portfolio](https://laifioussama-data.netlify.app) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/oussema-laifi-1505a8329) &nbsp;&nbsp; [oussema.laifi1@gmail.com](mailto:oussema.laifi1@gmail.com)
 
+## How long do you have?
+
+<details>
+<summary><b>10 seconds</b></summary>
+<br>
+
+I'm an apprentice in data and BI who builds small tools for people with real problems, and I want to do that full time as a forward deployed engineer.
+
+</details>
+
+<details>
+<summary><b>1 minute</b></summary>
+<br>
+
+- **Now**: reports for elected officials at the Département du Cantal, with SAP BusinessObjects and Power BI
+- **Before**: a rural mobility index, in collaboration with EPFL researchers
+- **On the side**: EduBridge, which I co-founded to help Tunisian students study data and AI in France
+- **To see how I work**: start with the [driving school manager](https://github.com/oussemalaifi/gestion-auto-ecole), a web app that leaves the Excel file in place
+
+</details>
+
+<details>
+<summary><b>5 minutes</b></summary>
+<br>
+
+1. Read [What broke](WHAT_BROKE.md): three mistakes, their causes, and what I changed
+2. Open the [child growth study](https://github.com/oussemalaifi/child-growth-analysis) and go to "What the model does not say"
+3. Write to me with a question: [oussema.laifi1@gmail.com](mailto:oussema.laifi1@gmail.com)
+
+</details>
+
 ## In the field
 
 ### Rural mobility, with EPFL researchers
@@ -53,6 +84,10 @@ I co-founded EduBridge to help Tunisian students get into data and AI degrees in
 </td>
 </tr>
 </table>
+
+## What broke
+
+My clustering once labelled Canada a fragile state. [Here is why, and two other things that went wrong.](WHAT_BROKE.md)
 
 ## 2026, stop by stop
 
